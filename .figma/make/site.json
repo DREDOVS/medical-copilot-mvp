@@ -1,0 +1,10 @@
+{
+  "description": "This AI-powered Clinical Decision Support EHR dashboard enhances medical decision-making by reducing cognitive load with precise, user-friendly interfaces.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
